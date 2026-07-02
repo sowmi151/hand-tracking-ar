@@ -1,8 +1,8 @@
-# 🧠 Neural Field — Hand-Tracked 3D Particle Space
+# ⚡ Neon Aura AR
 
-A cinematic, cyberpunk 3D particle system controlled entirely by hand gestures — no mouse, no keyboard. Built with **Three.js** for the visuals and **MediaPipe Hands** for real-time webcam-based hand tracking.
+A real-time, audio-reactive hand-tracking experience built directly on the camera feed — skeleton overlays, neon particle trails, cross-hand lightning arcs, and a generative Matrix-rain background, all driven by your hands and synced to procedural sound.
 
-🔗 **Live demo:** https://sowmi151.github.io/hand-tracking-ar/
+🔗 **Live demo:** _add your GitHub Pages link here_
 
 
 
@@ -12,21 +12,31 @@ A cinematic, cyberpunk 3D particle system controlled entirely by hand gestures �
 
 ## ✨ Features
 
-- **6,500 glowing particles** morphing between four formations: Sphere, Spiral, Torus, and Heart
-- **Real-time hand tracking** via webcam — no external sensors needed
-- **Gesture controls:**
-  - 🤏 **Pinch** (thumb + index) → zoom camera in/out
-  - 🖐️ **Open hand** → repel the particle field
-  - ✊ **Fist** → cycle to the next formation
-- Physics-based particle motion: spring return, friction, velocity-based glow highlighting
-- Cinematic camera drift, fog, and additive-blended neon glow (cyan / purple / pink)
-- Fully responsive, glassmorphic UI overlay with live hand-detection status
+- **Live hand skeleton overlay** — up to 2 hands tracked simultaneously via MediaPipe Hands, drawn directly over the mirrored webcam feed
+- **5 visual themes** — Rainbow, Cyberpunk, Lava, Ocean, Galaxy — switchable live from the bottom UI bar
+- **Gesture-driven effects:**
+  - 🤏 **Pinch** (thumb + index) → triggers a neon shockwave ripple + electronic "zap" sound
+  - 🖐️ **Open hand / fist** → live spread percentage tracked and shown in the HUD
+  - ✋✋ **Two hands** → connecting gradient lines between matching fingertips, electric lightning arcs when fingertips are close, and a rotating 10-point mandala pattern
+- **Procedural audio engine** (Web Audio API) — a continuous ambient hum that rises in pitch and volume as your two index fingers move closer together, plus a synthesized zap on every pinch
+- **Particle physics** — fingertip sparks with gravity, velocity, and fade-out life cycles
+- **Matrix-style rain background** that speeds up with hand movement velocity
+- **Live HUD** — hands detected, FPS, current gesture, and spread %, all in a glassmorphic panel
+
+## 🎮 How to use
+
+1. Open the live link and click **"Enter Experience"** (required to unlock audio + camera on most browsers)
+2. Grant camera access
+3. Move your hand(s) in front of the camera:
+   - Pinch to fire a shockwave
+   - Bring two hands together to hear the hum rise and see lightning arcs
+   - Pick a theme from the bottom bar at any time
 
 ## 🚀 Running it yourself
 
-Camera access requires **HTTPS or localhost** — opening the file directly (`file://`) will not work.
+Camera and audio access require **HTTPS or localhost** — opening the file directly (`file://`) will not work.
 
-**Option 1 — Just use the live link above.**
+**Option 1 — Use the live link above.**
 
 **Option 2 — Run locally:**
 ```bash
